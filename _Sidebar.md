@@ -13,7 +13,7 @@
 * [All Frequently Asked Questions](https://github.com/Aegistus/NVCC-Coding-Club/wiki/FAQ)
 
 ### Beginner's Guide  
-* Java
+* [Java](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Java-Beginner's-Guide)
 * Python
 
 ### Computer Science Fields of Study  
