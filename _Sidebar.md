@@ -1,15 +1,42 @@
-General Info  
+### General Info  
+* Weekly Meetings
+* Discord Rules
+* Wiki Rules
+* Constitution
+### Officer Bios  
+* President
+* Vice President
+* Secretary
+* Treasurer
+* Other Officers
+### FAQ  
 
-Officer Bios  
+### Beginner's Guide  
+* Java
+* Python
 
-FAQ  
+### Computer Science Fields of Study  
+* Web Development
+* Cyber Security
+* Game Development
+* Artificial Intelligence
+* Data Science
+* Computer Networking
+* Database Management Systems
+* Computer System Architecture
+* Operating Systems
+* Software Engineer
+* Other
 
-Beginner's Guide  
+### Coding Resources  
+* Articles
+* Books
+* Documentation
+* Online Courses
+* Software
+* Videos
+* Websites
 
-Computer Science Fields of Study  
+### Glossary  
 
-Coding Resources  
-
-Glossary  
-
-Archives  
+### Archives  
