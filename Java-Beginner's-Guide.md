@@ -33,3 +33,10 @@ Here are the three most popular Java IDEs:
 
 Further reading: https://hackr.io/blog/best-java-ides
 
+### 4. Creating Your First Program
+
+Following tradition, the first program everyone should write is the basic “Hello World” program.  
+
+This might vary depending on your IDE. All screenshots are taken in Eclipse:
+
+1. Create a new project in your IDE (Generally File>New>Java Project).
