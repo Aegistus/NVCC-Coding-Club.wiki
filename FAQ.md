@@ -1,6 +1,6 @@
 ### What does the Coding Club do?
-We provide a variety of events and resources depending on the needs of our club members. The style and content of the club can/will change with each officer regime, but here are some of the things that have been offered/done in the past:
-Weekly Meetings
+We provide a variety of events and resources depending on the needs of our club members. The style and content of the club can/will change with each officer regime, but here are some of the things that have been offered/done in the past:  
+* Weekly Meetings
 * Hackathons
 * Group Projects
 * This Wiki
@@ -20,6 +20,7 @@ Of course! Many of our veteran members came to the club with little to no knowle
 ### But seriously, is it okay if I know nothing about coding?
 Yes. Some of the activities we do during meetings are tailored for more experienced coders, but in those cases we’ll generally split up into teams where beginners will be with more experienced programmers. That way, beginners can pick up some new skills or see the thought process of someone who *kinda* knows what they’re doing.
 Now stop asking!!
+
 ### Which programming language is the best?
 Scratch. No competition. (This guy is lying best one is https://www.alice.org/ Diego C)
 
@@ -27,13 +28,16 @@ Okay, not really. This is a very complex question that doesn’t really have an 
 If you want to work in web development, JavaScript is a must know. If you want to work in game development, C# and C++ are good choices. If you want to work with databases, SQL is a good place to start.
 ### What languages do we use in the Coding Club and which do we recommend?
 Our two most popular languages are Java and Python. If you are looking to take Computer Science at NVCC, Java is probably going to be the language you see the most. There is at least one professor who uses Python, but the vast majority of professors use Java. While not as common in our formal education setting, Python is a great language for beginners. It’s very common for people who are self-taught or just generally not being formally educated to start with Python.
+
 ### Which CSC professor at NVCC  is the best?
 Professor Ahmad. Duh.*
     *Professor Ahmad is our club advisor, so we are required by law to say this.
+
 ### Are memes allowed?
 
 ### Is this club secretly a cult?
 We can neither confirm nor deny the validity of this statement.
+
 ### Are we allowed to promote/show off our own projects?
 Yes, absolutely! All members are allowed (and encouraged) to show off whatever projects they’ve been working on either during meetings or in the Discord server. Time should be set aside each meeting for members to share their work. If you also want constructive feedback, feel free to ask for it.
 
