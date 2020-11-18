@@ -4,7 +4,7 @@
 * Wiki Rules
 * Constitution
 ### Officer Bios  
-* President
+* [President](https://github.com/Aegistus/NVCC-Coding-Club/wiki/President-Bio)
 * Vice President
 * Secretary
 * Treasurer
