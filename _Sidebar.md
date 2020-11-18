@@ -1,6 +1,6 @@
 ### General Info  
-* Weekly Meetings
-* Discord Rules
+* [Weekly Meetings](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Weekly-Meetings)
+* [Discord Rules](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Discord-Rules)
 * Wiki Rules
 * Constitution
 ### Officer Bios  
