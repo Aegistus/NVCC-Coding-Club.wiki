@@ -13,6 +13,7 @@
 * [All Frequently Asked Questions](https://github.com/Aegistus/NVCC-Coding-Club/wiki/FAQ)
 
 ### Beginner's Guide  
+* General Introduction to Coding
 * [Java](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Java-Beginner's-Guide)
 * Python
 
