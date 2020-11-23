@@ -1,3 +1,5 @@
+Link to the club's Discord server: https://discord.gg/hxpAJqY
+
 Here are the discord server and general club rules, please read carefully as the deliberate breaking of some of these rules might cause you to be expelled or banned from this club:  
 
 * Change your nicknames to match at least your first 
