@@ -12,6 +12,7 @@ Good and Bad Security Practices: To know what to and not to do. Know things like
 
 If you are looking for a place to start in Cyber Security I would recommend if not taking classes about it at NOVA, to follow the Comptia certification program, there are resources to study for free, or get an Udemy course (which is what I did).
 
+[[https://github.com/Aegistus/NVCC-Coding-Club/blob/main/Images/Comptia%20Career%20Pathway.jpg]]
 Picture comes from:  I recommend to check this website out to learn more about it [Comptia](https://www.comptia.org/blog/the-comptia-career-pathways-it-careers-are-made-here) (not sponsored btw lol) 
  
 There is so much more to the field, which couldn't fit in this document alone, but hopefully, this will give you an idea of what it is about. (Feel free to correct my grammar or info!)
