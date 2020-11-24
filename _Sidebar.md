@@ -35,7 +35,7 @@
 * [Books](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Books)
 * [Documentation](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Documentation)
 * [Online Courses](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Online-Courses)
-* [Software]()
+* [Software](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Software)
 * [Videos](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Videos)
 * [Websites]()
 
