@@ -1,6 +1,6 @@
-#Diego E Colmenarez Lobo
+# Diego E Colmenarez Lobo
 
-##Treasurer (Spring 2020-)
+## Treasurer (Spring 2020-)
 
 Greetings fellow club members, 
 
