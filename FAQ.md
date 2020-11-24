@@ -34,7 +34,7 @@ Professor Ahmad. Duh.*
     *Professor Ahmad is our club advisor, so we are required by law to say this.
 
 ### Are memes allowed?
-<img src="https://github.com/Aegistus/NVCC-Coding-Club/blob/main/Images/Perhaps%20meme.jpg" width="48">
+<img src="https://github.com/Aegistus/NVCC-Coding-Club/blob/main/Images/Perhaps%20meme.jpg" width="192">
 
 ### Is this club secretly a cult?
 We can neither confirm nor deny the validity of this statement.
