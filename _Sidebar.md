@@ -40,6 +40,6 @@
 * [Websites]()
 
 ### Glossary  
-* All Glossary Terms
+* [All Glossary Terms](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Glossary)
 
 ### Archives  
