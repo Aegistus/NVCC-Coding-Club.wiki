@@ -14,7 +14,7 @@ If you are looking for a place to start in Cyber Security I would recommend if n
 
 [[https://github.com/Aegistus/NVCC-Coding-Club/blob/main/Images/Comptia%20Career%20Pathway.jpg]]
 
-Picture comes from:  I recommend to check this website out to learn more about it [Comptia](https://www.comptia.org/blog/the-comptia-career-pathways-it-careers-are-made-here) (not sponsored btw lol) 
+Picture comes from [Comptia](https://www.comptia.org/blog/the-comptia-career-pathways-it-careers-are-made-here) I recommend checking the website out to learn more about the career paths and such (not sponsored btw lol) 
  
 There is so much more to the field, which couldn't fit in this document alone, but hopefully, this will give you an idea of what it is about. (Feel free to correct my grammar or info!)
 
