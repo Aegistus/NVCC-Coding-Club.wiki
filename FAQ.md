@@ -22,7 +22,9 @@ Yes. Some of the activities we do during meetings are tailored for more experien
 Now stop asking!!
 
 ### Which programming language is the best?
-Scratch. No competition. (This guy is lying best one is https://www.alice.org/ Diego C)
+<img src="https://github.com/Aegistus/NVCC-Coding-Club/blob/main/Images/Scratch.png" width="192"> <img src="https://github.com/Aegistus/NVCC-Coding-Club/blob/main/Images/Deal%20with%20it.png" width="192">
+
+Scratch. No competition. (This guy is lying best one is [AlIcE](https://www.alice.org/)
 
 Okay, not really. This is a very complex question that doesn’t really have an answer. After all, there wouldn’t be so many programming languages if one was inherently superior. The real question is: which programming language is best for the task?  
 If you want to work in web development, JavaScript is a must know. If you want to work in game development, C# and C++ are good choices. If you want to work with databases, SQL is a good place to start.
