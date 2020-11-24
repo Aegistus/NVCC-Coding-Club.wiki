@@ -1,0 +1,2 @@
+- **Python Documentation:**   
+https://docs.python.org/3/ Here's the Python documentation.  If you need to know anything about anything in Python, this is hands-down the most comprehensive (and imo best) resource to learn from. (Benjamin)
