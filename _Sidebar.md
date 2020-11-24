@@ -32,12 +32,12 @@
 
 ### Coding Resources  
 * [Articles](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Articles)
-* Books
-* Documentation
-* Online Courses
-* Software
-* Videos
-* Websites
+* [Books](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Books)
+* [Documentation]()
+* [Online Courses]()
+* [Software]()
+* [Videos]()
+* [Websites]()
 
 ### Glossary  
 * All Glossary Terms
