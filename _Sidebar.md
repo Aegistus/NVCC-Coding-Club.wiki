@@ -19,7 +19,7 @@
 
 ### Computer Science Fields of Study  
 * Web Development
-* Cyber Security
+* [Cyber Security](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Cyber-Security)
 * Game Development
 * Artificial Intelligence
 * Data Science
