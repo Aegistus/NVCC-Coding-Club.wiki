@@ -6,9 +6,9 @@
 * [Guidelines for the Reservation and Use of Udemy Accounts]()
 ### Officer Bios  
 * [President](https://github.com/Aegistus/NVCC-Coding-Club/wiki/President-Bio)
-* [Vice President](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Treasurer-Bio)
+* Vice President
 * Secretary
-* Treasurer
+* [Treasurer](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Treasurer-Bio)
 * Other Officers
 ### FAQ  
 * [All Frequently Asked Questions](https://github.com/Aegistus/NVCC-Coding-Club/wiki/FAQ)
