@@ -33,7 +33,7 @@
 ### Coding Resources  
 * [Articles](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Articles)
 * [Books](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Books)
-* [Documentation]()
+* [Documentation](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Documentation)
 * [Online Courses]()
 * [Software]()
 * [Videos]()
