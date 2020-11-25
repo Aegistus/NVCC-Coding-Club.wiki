@@ -41,4 +41,4 @@ This might vary depending on your IDE. All screenshots are taken in Eclipse:
 
 1. Create a new project in your IDE (Generally File>New>Java Project).
 
-[[Images/Create New Java Project.png]]
+[Images/Create New Java Project.png]
