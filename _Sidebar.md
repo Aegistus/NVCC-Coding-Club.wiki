@@ -7,7 +7,7 @@
 ### Officer Bios  
 * [President](https://github.com/Aegistus/NVCC-Coding-Club/wiki/President-Bio)
 * Vice President
-* Secretary
+* [Secretary](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Secretary-Bio)
 * [Treasurer](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Treasurer-Bio)
 * Other Officers
 ### FAQ  
