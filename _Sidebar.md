@@ -2,7 +2,7 @@
 * [Weekly Meetings](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Weekly-Meetings)
 * [Discord Rules](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Discord-Rules)
 * Wiki Contribution Rules/Guide
-* Constitution
+* [Constitution](https://github.com/Aegistus/NVCC-Coding-Club/wiki/Club-Constitution)
 * [Guidelines for the Reservation and Use of Udemy Accounts]()
 ### Officer Bios  
 * [President](https://github.com/Aegistus/NVCC-Coding-Club/wiki/President-Bio)
