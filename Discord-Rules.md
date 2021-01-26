@@ -1,8 +1,8 @@
 Link to the club's Discord server: https://discord.gg/hxpAJqY
 
-Here are the discord server and general club rules, please read carefully as the deliberate breaking of some of these rules might cause you to be expelled or banned from this club:  
+Here are the Discord server and general club rules. Please read carefully as the deliberate breaking of some of these rules may cause you to be expelled or banned from this club:  
 
-* Change your nicknames to match at least your first 
+* Change your nicknames to match at least your first name 
 * Post content in the correct channels
 * Pick roles when you join
 * Do not bad-mouth Prof. Ahmad. He is our advisor and on the server
@@ -15,4 +15,4 @@ Here are the discord server and general club rules, please read carefully as the
 * Do not post someone else's personal information
 * Do not send/Link any harmful material, such as malware
 
-For any issues concerning a fellow club member, please report to one of the sitting officers for review.
+For any issues concerning a fellow club member, please report them to one of the sitting officers for review.
