@@ -7,8 +7,12 @@ Link to the Club's Discord: https://discord.gg/hxpAJqY
 ## How to Join Weekly Meetings
 
 Once you have joined Discord, you should see a list of channels on the left.
+
 <img src="https://github.com/Aegistus/NVCC-Coding-Club/blob/main/Images/Discord Channels.png">
+
 Scroll down on the channels list and click on the Main Meeting voice channel.
+
+<img src="https://github.com/Aegistus/NVCC-Coding-Club/blob/main/Images/Discord Main Meeting Channel.png">
 
 ## What Happens During Weekly Meetings
 
