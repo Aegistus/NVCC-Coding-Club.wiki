@@ -7,7 +7,7 @@ Link to the Club's Discord: https://discord.gg/hxpAJqY
 ## How to Join Weekly Meetings
 
 Once you have joined Discord, you should see a list of channels on the left.
-<img src="Images/Discord Channels.png" width="192">
+<img src="Images/Discord Channels.png">
 Scroll down on the channels list and click on the Main Meeting voice channel.
 
 ## What Happens During Weekly Meetings
