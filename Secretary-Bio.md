@@ -8,4 +8,4 @@ Before I came to NVCC, I had not coded once. In fact, my schedule in high school
 
 I joined the coding club in the Fall of 2020 and applied for the position of Secretary. I ran unopposed and was ultimately awarded the position. I have greatly appreciated the club for advancing my motivation to work on coding outside of the classroom. I ended up learning HTML, CSS, PHP, and some JavaScript through projects worked on for the club along with the Java I learned from NOVA. I have made great connections within the club and have grown confident in discussing Computer Science concepts during our meetings. Along with being the Secretary of the Coding Club, I am also the President of the Woodbridge campus’s Student Government Association, Treasurer of the 3D Printing and Design Club, and am a member of the NOVA FORENSIC team. If anyone is interested in getting in contact with me, here is my Linkedin: https://www.linkedin.com/in/leah-ican-772484116
 
-
+<img src= "https://github.com/Aegistus/NVCC-Coding-Club/blob/main/Images/Officers/Leah_Ican.jpg">
