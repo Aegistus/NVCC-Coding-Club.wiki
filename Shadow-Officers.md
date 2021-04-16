@@ -1,0 +1,7 @@
+Christopher 
+
+I’ve had NOVA professors work with and for me on projects after I finished all my welding courses and started my own fabrication shop. Now I’m fast tracked on mechanical engineering and can’t wait to learn coding. I don’t know much but will learn in a hurry not only because I want to m, but I have to. I feel I can adequately fulfill any leadership requirements because I am outgoing and assertive. I like scuba diving, sky diving, playing music, call of duty, surfing and riding dirtbikes. I’m also an avid photographer.
+
+Aren Waheed
+
+I would love to become a shadow officer for the club because I have a great interest in the club. I love programming and being able to communicate with other people who have the same interest as me, which makes programming even more enjoyable. I believe I will be a great fit for this position because I have a passion for not only programming but also communicating with others. I believe making connections with other people and being friendly is important in not only the programming field but also in any other field. I also believe working with others while practicing programming will generate more positivity and relationships throughout the club, which will lead to the club receiving more interest.
