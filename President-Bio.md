@@ -14,3 +14,5 @@ My history with this club is almost as unexpected. After becoming a Computer Sci
 In the Spring of 2020, Woojin got an offer from SAIC for a full-time job, and thus had to step down as club president. I have been president of the club ever since.
 
 I hope my story inspires and helps others in finding their own path in the world of programming and Computer Science. My greatest piece of advice for everyone is to find something you’re passionate about, and use it as a gateway into programming.
+
+<img src "Images/Officers/Joe_Ballanderson.jpg">
