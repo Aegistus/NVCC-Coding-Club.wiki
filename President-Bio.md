@@ -15,4 +15,4 @@ In the Spring of 2020, Woojin got an offer from SAIC for a full-time job, and th
 
 I hope my story inspires and helps others in finding their own path in the world of programming and Computer Science. My greatest piece of advice for everyone is to find something you’re passionate about, and use it as a gateway into programming.
 
-<img src "Images/Officers/Joe_Ballanderson.jpg">
+<img src "https://github.com/Aegistus/NVCC-Coding-Club/blob/main/Images/Officers/Joe_Ballanderson.JPG">
